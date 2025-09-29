@@ -1,1 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+
 @import "tailwindcss";
+
+@theme {
+  --color-pri: #e22418;
+  --color-sec: #fef200;
+  --color-ter: #fffae2;
+}
+
+* {
+  font-family: "League Spartan", sans-serif;
+}
+
+body {
+  @apply bg-ter;
+}
+
+h1 {
+  @apply text-8xl font-bold;
+}
+h2 {
+  @apply text-6xl font-bold;
+}
+h3 {
+  @apply text-5xl font-bold;
+}
+h4 {
+  @apply text-4xl font-bold;
+}
+h5 {
+  @apply text-3xl font-bold;
+}
+h6 {
+  @apply text-2xl font-bold;
+}

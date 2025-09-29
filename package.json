@@ -1,5 +1,5 @@
 {
-  "name": "react-vite-gsap-starter",
+  "name": "maggi",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -12,9 +12,12 @@
   "dependencies": {
     "@tailwindcss/vite": "^4.1.13",
     "@vitejs/plugin-react-swc": "^4.0.1",
+    "clsx": "^2.1.1",
     "gsap": "^3.13.0",
+    "lenis": "^1.3.11",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "tailwind-merge": "^3.3.1",
     "tailwindcss": "^4.1.13"
   },
   "devDependencies": {

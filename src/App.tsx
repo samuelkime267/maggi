@@ -1,8 +1,26 @@
+import ReactLenis from "lenis/react";
+import {
+  Hero,
+  Navbar,
+  Products,
+  WhyMaggi,
+  Recipes,
+  Footer,
+} from "./components";
+
 function App() {
   return (
-    <div>
-      <h1 className="text-red-900"> hello world</h1>
-    </div>
+    <>
+      <ReactLenis root />
+      <main className="grid grid-cols-1 gap-8 relative">
+        <Navbar />
+        <Hero />
+        <WhyMaggi />
+        <Products />
+        <Recipes />
+        <Footer />
+      </main>
+    </>
   );
 }
 

@@ -1,0 +1,19 @@
+import React from "react";
+
+export default function Star(props: React.SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      width="16"
+      height="16"
+      viewBox="0 0 16 16"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      {...props}
+    >
+      <path
+        d="M7.99992 11.5135L12.1199 14.0002L11.0266 9.3135L14.6666 6.16016L9.87325 5.74683L7.99992 1.3335L6.12659 5.74683L1.33325 6.16016L4.96659 9.3135L3.87992 14.0002L7.99992 11.5135Z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
