@@ -1,5 +1,4 @@
 import { recipes } from "@/data/recipes.data";
-import React from "react";
 import Button from "./Button";
 import { Clock, Spatula } from "./icons";
 
